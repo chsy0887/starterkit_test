@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn *)",
+      "Bash(npm run *)",
+      "Bash(npm ls *)",
+      "Bash(taskkill /PID 16080 /F)",
+      "PowerShell(Stop-Process -Id 13384 -Force)"
+    ]
+  }
+}
